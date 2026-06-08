@@ -1,0 +1,6 @@
+order_id,customer_id,product,category,price,quantity,order_date
+1,101,Shirt,Clothing,500,2,2024-01-01
+2,102,Shoes,Footwear,1500,1,2024-01-02
+3,103,Watch,Accessories,,1,2024-01-03
+4,104,Shirt,Clothing,500,2,
+4,104,Shirt,Clothing,500,2,
